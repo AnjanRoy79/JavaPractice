@@ -1,0 +1,385 @@
+!SESSION 2026-01-09 17:53:28.253 -----------------------------------------------
+eclipse.buildId=4.38.0.20251204-0849
+java.version=21.0.9
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_IN
+Framework arguments:  -product org.eclipse.epp.package.java.product
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.eclipse.epp.package.java.product
+
+!ENTRY ch.qos.logback.classic 1 0 2026-01-09 17:53:32.558
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY ch.qos.logback.classic 1 0 2026-01-09 17:53:43.164
+!MESSAGE Logback config file: C:\Users\anjan\Desktop\JAVA\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.7.101.20251017-1242.xml
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 17:53:54.484
+!MESSAGE [Info] Starting language server with binary lsp agent.
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 17:53:54.490
+!MESSAGE [Info] Found native binary in fragment bundle: com.microsoft.copilot.eclipse.core.agent.win32
+
+!ENTRY org.eclipse.egit.ui 2 0 2026-01-09 17:53:54.606
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\anjan'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 17:53:54.783
+!MESSAGE [Info] Lsp agent started successfully.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 17:54:03.359
+!MESSAGE [Info]	[lsp] GitHub Copilot Language Server 1.401.0 initialized
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 17:54:03.776
+!MESSAGE [Info]	[default] Policy watcher started for GitHub Copilot Plugin
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 17:54:04.732
+!MESSAGE [Info]	[certificates] Removed 8 expired certificates
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 17:54:05.579
+!MESSAGE [Info]	[GithubAvailableEmbeddingTypes] Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 17:54:06.250
+!MESSAGE [Info]	[AutoModelService] Auto model cache cleared due to token update
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 17:54:06.255
+!MESSAGE [Info]	[Semantic Search] Semantic search is disabled { reason: 'watchedFiles capability is not available' }
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 17:54:06.258
+!MESSAGE [Info]	[CopilotMCP] MCP state changed from false to true
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:05:24.044
+!MESSAGE [Info] Completion request timed out after 5000 milliseconds
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:05:25.288
+!MESSAGE [Info]	[fetchCompletions] Request 2a570f6f-d2cc-4321-9fd3-4072cc2daffe at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 853.296399999992ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:05:25.342
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:06:53.301
+!MESSAGE [Info] Document is null for editor: Demo1.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:06:53.302
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/anjan/Desktop/JAVA/PractiseJAVA/src/Demo1.java
+!SESSION 2026-01-09 18:07:00.088 -----------------------------------------------
+eclipse.buildId=4.38.0.20251204-0849
+java.version=21.0.9
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_IN
+Framework arguments:  -product org.eclipse.epp.package.java.product
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.eclipse.epp.package.java.product
+
+!ENTRY ch.qos.logback.classic 1 0 2026-01-09 18:07:07.657
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY ch.qos.logback.classic 1 0 2026-01-09 18:07:13.675
+!MESSAGE Logback config file: C:\Users\anjan\Desktop\JAVA\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.7.101.20251017-1242.xml
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:07:26.371
+!MESSAGE [Info] Starting language server with binary lsp agent.
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:07:26.376
+!MESSAGE [Info] Found native binary in fragment bundle: com.microsoft.copilot.eclipse.core.agent.win32
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:07:26.421
+!MESSAGE [Info] Lsp agent started successfully.
+
+!ENTRY org.eclipse.egit.ui 2 0 2026-01-09 18:07:26.516
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\anjan'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:07:33.254
+!MESSAGE [Info]	[lsp] GitHub Copilot Language Server 1.401.0 initialized
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:07:33.329
+!MESSAGE [Info]	[default] Policy watcher started for GitHub Copilot Plugin
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:07:33.437
+!MESSAGE [Info]	[certificates] Removed 8 expired certificates
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:07:34.509
+!MESSAGE [Info]	[GithubAvailableEmbeddingTypes] Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:07:35.023
+!MESSAGE [Info]	[AutoModelService] Auto model cache cleared due to token update
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:07:35.024
+!MESSAGE [Info]	[CopilotMCP] MCP state changed from false to true
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:07:35.026
+!MESSAGE [Info]	[Semantic Search] Semantic search is disabled { reason: 'watchedFiles capability is not available' }
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:09:05.840
+!MESSAGE [Info] Document is null for editor: Demo1.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:09:05.842
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/anjan/Desktop/JAVA/PractiseJAVA/src/Demo1.java
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:10:04.794
+!MESSAGE [Info]	[fetchCompletions] Request 9b719527-a5de-4ac4-8628-06a633e31411 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1194.0183000000252ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:10:04.913
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:10:05.321
+!MESSAGE [Info]	[fetchCompletions] Request 740f839b-3a01-4ceb-bdc1-f85bc11b123f at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 305.90989999999874ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:10:05.418
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:10:05.972
+!MESSAGE [Info]	[fetchCompletions] Request de3b4556-9a77-4d8f-a550-4c59ca87d3eb at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 383.9600999999966ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:10:05.974
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:12:40.730
+!MESSAGE [Info] Document is null for editor: Demo1.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:12:40.731
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/anjan/Desktop/JAVA/PractiseJAVA/src/Demo1.java
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:12:44.883
+!MESSAGE [Info]	[fetchCompletions] Request 2bf1c7c3-0701-4f4f-8c6a-d4cbe3c6ee48 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 1099.8501000000397ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:12:44.926
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:12:45.360
+!MESSAGE [Info]	[fetchCompletions] Request 50de94ab-fa5d-4686-8828-22540497a47d at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 380.38120000000345ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:12:45.362
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:13:08.883
+!MESSAGE [Info] Document is null for editor: inheritance.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:13:08.886
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/anjan/Desktop/JAVA/PractiseJAVA/src/inheritance.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:13:10.151
+!MESSAGE [Info] Document is null for editor: Abstraction.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:13:10.153
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/anjan/Desktop/JAVA/PractiseJAVA/src/Abstraction.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:13:15.120
+!MESSAGE [Info] Document is null for editor: ArrayIndexOutOfBound.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:13:15.122
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/anjan/Desktop/JAVA/PractiseJAVA/src/ArrayIndexOutOfBound.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:13:18.360
+!MESSAGE [Info] Document is null for editor: ArrayListSorter.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:13:18.362
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/anjan/Desktop/JAVA/PractiseJAVA/src/ArrayListSorter.java
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:13:20.622
+!MESSAGE [Info]	[fetchCompletions] Request 0714d468-cabb-43bd-9b54-6455d157272e at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 400.1423000000068ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:13:20.623
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:13:33.535
+!MESSAGE [Info] Document is null for editor: ReverseStringwithoutfunction.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:13:33.536
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/anjan/Desktop/JAVA/PractiseJAVA/src/ReverseStringwithoutfunction.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:13:36.589
+!MESSAGE [Info] Document is null for editor: StringReverser.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:13:36.591
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/anjan/Desktop/JAVA/PractiseJAVA/src/StringReverser.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:13:37.431
+!MESSAGE [Info] Document is null for editor: overriding.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:13:37.433
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/anjan/Desktop/JAVA/PractiseJAVA/src/overriding.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:13:38.232
+!MESSAGE [Info] Document is null for editor: NullPointerExample.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:13:38.234
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/anjan/Desktop/JAVA/PractiseJAVA/src/NullPointerExample.java
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:13:55.994
+!MESSAGE [Info]	[fetchCompletions] Request 4001debb-28e8-40fa-8f8e-64b08ea13411 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 384.30650000000605ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:13:56.002
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:13:58.708
+!MESSAGE [Info] Document is null for editor: MultipleInheritance.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:13:58.709
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/anjan/Desktop/JAVA/PractiseJAVA/src/MultipleInheritance.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:14:12.898
+!MESSAGE [Info] Document is null for editor: overloading.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:14:12.899
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/anjan/Desktop/JAVA/PractiseJAVA/src/overloading.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:14:31.091
+!MESSAGE [Info] Document is null for editor: NullPointerExample.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:14:31.092
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/anjan/Desktop/JAVA/PractiseJAVA/src/NullPointerExample.java
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:15:31.340
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:15:31.341
+!MESSAGE [Info]	[fetchCompletions] Request 1ff44a23-d88d-4933-8e78-ee9b1deeb5a3 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 390.18979999999283ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:15:31.757
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [null]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:15:31.757
+!MESSAGE [Info]	[fetchCompletions] Request a895bfdd-b460-4f60-910c-f51f186eedaf at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 385.8843999999808ms
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:15:52.505
+!MESSAGE [Info] Document is null for editor: overloading.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:15:52.506
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/anjan/Desktop/JAVA/PractiseJAVA/src/overloading.java
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:16:02.493
+!MESSAGE [Info]	[fetchCompletions] Request 0994e7f5-dc47-41f2-a081-15c80325d5f4 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 363.9916000000085ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:16:02.581
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:16:02.975
+!MESSAGE [Info]	[fetchCompletions] Request f84dd1aa-1cd5-4102-9bf1-ba4bc0b04869 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 380.9826999999932ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:16:03.030
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:16:03.402
+!MESSAGE [Info]	[fetchCompletions] Request a32aa51f-7df5-4fb7-8556-f9630458fdc8 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 343.9211999999825ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:16:03.503
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:16:06.215
+!MESSAGE [Info]	[fetchCompletions] Request d2c1ac9c-6ec8-48fa-b6d4-c5cd926a4117 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 933.2370999999694ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:16:06.216
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:16:06.612
+!MESSAGE [Info]	[fetchCompletions] Request 8651081c-4c40-4f2d-86c9-6b635ed2fd0e at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 384.32680000003893ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:16:06.790
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:16:07.187
+!MESSAGE [Info]	[fetchCompletions] Request 6a3e9b6b-9233-44a8-b7d8-26e8d679176c at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 375.3134999999893ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:16:07.295
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:16:10.993
+!MESSAGE [Info]	[fetchCompletions] Request a0ce58f3-3baf-4518-b60a-791decf53641 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 426.76819999999134ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:16:10.995
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [null]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:16:15.517
+!MESSAGE [Info]	[fetchCompletions] Request ca1b85e1-912c-44a9-ab81-115fc54c8acf at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 547.7619000000414ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:16:15.518
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:16:48.146
+!MESSAGE [Info]	[fetchCompletions] Request b970ce58-52c0-4e13-bebc-481704b30170 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 594.8035000000382ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:16:48.149
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:16:49.856
+!MESSAGE [Info]	[fetchCompletions] Request 1d680a29-9f46-4b98-a660-1ec808b91c95 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 864.8510999999708ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:16:49.956
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:16:50.368
+!MESSAGE [Info]	[fetchCompletions] Request 9309feb7-7303-4591-8a41-22c40c9f58b2 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 402.6418999999296ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:16:50.492
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:16:57.218
+!MESSAGE [Info] Document is null for editor: overloading.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:16:57.220
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/anjan/Desktop/JAVA/PractiseJAVA/src/overloading.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:17:14.760
+!MESSAGE [Info] Document is null for editor: demo3.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:17:14.762
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/anjan/Desktop/JAVA/PractiseJAVA/src/demo3.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:20:43.968
+!MESSAGE [Info] Document is null for editor: overloading.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:20:43.970
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/anjan/Desktop/JAVA/PractiseJAVA/src/overloading.java
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:20:59.014
+!MESSAGE [Info]	[fetchCompletions] Request cbc3c7f1-693a-4c75-b192-582d7591b0ea at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 2262.2203000000445ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:20:59.033
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:20:59.617
+!MESSAGE [Info]	[fetchCompletions] Request 3e5fee37-7997-44f2-9fb5-27ba3f08cf54 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 569.5903999999864ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:20:59.618
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:21:00.048
+!MESSAGE [Info]	[fetchCompletions] Request 7bb6fdb4-72c4-451e-9481-423f63bb16cf at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 407.47060000000056ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:21:00.143
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:21:52.029
+!MESSAGE [Info]	[fetchCompletions] Request 197b0281-c8da-43f1-a85f-b38f82f32581 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 324.1020000000717ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:21:52.090
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:21:52.843
+!MESSAGE [Info]	[fetchCompletions] Request c860ef00-c619-4f5f-b5b2-23dc6dd6c892 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 720.8342999999877ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-01-09 18:21:52.844
+!MESSAGE [Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:23:12.419
+!MESSAGE [Info] Document is null for editor: overriding.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:23:12.421
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/anjan/Desktop/JAVA/PractiseJAVA/src/overriding.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:23:14.388
+!MESSAGE [Info] Document is null for editor: Variable_default_value.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:23:14.389
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/anjan/Desktop/JAVA/PractiseJAVA/src/Variable_default_value.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:23:26.342
+!MESSAGE [Info] Document is null for editor: NullPointerExample.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:23:26.343
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/anjan/Desktop/JAVA/PractiseJAVA/src/NullPointerExample.java
