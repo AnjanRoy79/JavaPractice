@@ -383,3 +383,172 @@ This warning can be switched off on the Team > Git > Confirmations and Warnings 
 
 !ENTRY com.microsoft.copilot.eclipse 1 0 2026-01-09 18:23:26.343
 !MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/anjan/Desktop/JAVA/PractiseJAVA/src/NullPointerExample.java
+!SESSION 2026-03-11 18:54:57.444 -----------------------------------------------
+eclipse.buildId=4.39.0.20260305-0817
+java.version=21.0.9
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_IN
+Framework arguments:  -product org.eclipse.epp.package.java.product
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.eclipse.epp.package.java.product
+
+!ENTRY ch.qos.logback.classic 1 0 2026-03-11 18:55:03.397
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY ch.qos.logback.classic 1 0 2026-03-11 18:55:38.594
+!MESSAGE Logback config file: C:\Users\anjan\Desktop\JAVA\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.7.101.20251017-1242.xml
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-03-11 18:55:46.616
+!MESSAGE [Info] Starting language server with binary lsp agent.
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-03-11 18:55:46.624
+!MESSAGE [Info] Found native binary in fragment bundle: com.microsoft.copilot.eclipse.core.agent.win32
+
+!ENTRY org.eclipse.egit.ui 2 0 2026-03-11 18:55:46.735
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\anjan'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-03-11 18:55:46.900
+!MESSAGE [Info] Binary agent started successfully.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-03-11 18:55:53.036
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[lsp] GitHub Copilot Language Server 1.412.0 initialized
+
+!ENTRY org.eclipse.lsp4e 2 0 2026-03-11 18:55:53.217
+!MESSAGE [LS:GitHub Copilot Language Server][Warning]	[McpAutoApproveService] Invalid McpAutoApproveService config, resetting to empty undefined
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-03-11 18:55:53.219
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[certificates] Removed 8 expired certificates
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-03-11 18:55:53.252
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[default] Policy watcher started for GitHub Copilot Plugin
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-03-11 18:55:53.837
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[GithubAvailableEmbeddingTypes] Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-03-11 18:55:54.476
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[Semantic Search] Semantic search is disabled { reason: 'watchedFiles capability is not available' }
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-03-11 18:55:54.478
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[CopilotMCP] MCP state changed from false to true
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-03-11 18:55:54.479
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AutoModelService] Auto model cache cleared due to token update
+
+!ENTRY org.eclipse.lsp4e 2 0 2026-03-11 18:55:54.805
+!MESSAGE [LS:GitHub Copilot Language Server][Warning]	[McpAutoApproveService] Invalid McpAutoApproveService config, resetting to empty undefined
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-03-11 18:57:06.186
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[default] Context provider relatedFilesShim exceeded time budget of 150ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-03-11 18:57:07.009
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 01d9c85d-e1aa-4022-9278-c0408869b2f0 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 808.7049000000115ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-03-11 18:57:07.041
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[streamChoices] solution 0 returned. finish reason: [stop]
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-03-11 18:57:26.210
+!MESSAGE [Info] Document is null for editor: NullPointerExample.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-03-11 18:57:26.211
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/anjan/Desktop/JAVA/PractiseJAVA/src/NullPointerExample.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-03-11 18:58:59.133
+!MESSAGE [Info] Document is null for editor: demo3.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-03-11 18:58:59.134
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/anjan/Desktop/JAVA/PractiseJAVA/src/demo3.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-03-11 18:58:59.713
+!MESSAGE [Info] Document is null for editor: overloading.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-03-11 18:58:59.714
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/anjan/Desktop/JAVA/PractiseJAVA/src/overloading.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-03-11 18:59:00.387
+!MESSAGE [Info] Document is null for editor: Abstraction.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-03-11 18:59:00.388
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/anjan/Desktop/JAVA/PractiseJAVA/src/Abstraction.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-03-11 19:04:21.355
+!MESSAGE [Info] Document is null for editor: Abstraction.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-03-11 19:04:21.357
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/anjan/Desktop/JAVA/PractiseJAVA/src/javaPractise/Abstraction.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-03-11 19:04:21.382
+!MESSAGE [Info] Document is null for editor: demo3.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-03-11 19:04:21.383
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/anjan/Desktop/JAVA/PractiseJAVA/src/javaPractise/demo3.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-03-11 19:04:21.423
+!MESSAGE [Info] Document is null for editor: Variable_default_value.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-03-11 19:04:21.424
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/anjan/Desktop/JAVA/PractiseJAVA/src/javaPractise/Variable_default_value.java
+!SESSION 2026-03-11 19:04:42.107 -----------------------------------------------
+eclipse.buildId=4.39.0.20260305-0817
+java.version=21.0.9
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_IN
+Framework arguments:  -product org.eclipse.epp.package.java.product
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.eclipse.epp.package.java.product
+
+!ENTRY ch.qos.logback.classic 1 0 2026-03-11 19:04:47.621
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY ch.qos.logback.classic 1 0 2026-03-11 19:04:55.409
+!MESSAGE Logback config file: C:\Users\anjan\Desktop\JAVA\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.7.101.20251017-1242.xml
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-03-11 19:05:05.862
+!MESSAGE [Info] Starting language server with binary lsp agent.
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-03-11 19:05:05.901
+!MESSAGE [Info] Found native binary in fragment bundle: com.microsoft.copilot.eclipse.core.agent.win32
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-03-11 19:05:05.935
+!MESSAGE [Info] Binary agent started successfully.
+
+!ENTRY org.eclipse.egit.ui 2 0 2026-03-11 19:05:06.045
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\anjan'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-03-11 19:05:12.565
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[lsp] GitHub Copilot Language Server 1.412.0 initialized
+
+!ENTRY org.eclipse.lsp4e 2 0 2026-03-11 19:05:12.791
+!MESSAGE [LS:GitHub Copilot Language Server][Warning]	[McpAutoApproveService] Invalid McpAutoApproveService config, resetting to empty undefined
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-03-11 19:05:12.793
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[certificates] Removed 8 expired certificates
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-03-11 19:05:12.847
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[default] Policy watcher started for GitHub Copilot Plugin
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-03-11 19:05:13.424
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[GithubAvailableEmbeddingTypes] Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-03-11 19:05:14.055
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AutoModelService] Auto model cache cleared due to token update
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-03-11 19:05:14.056
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[CopilotMCP] MCP state changed from false to true
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-03-11 19:05:14.059
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[Semantic Search] Semantic search is disabled { reason: 'watchedFiles capability is not available' }
+
+!ENTRY org.eclipse.lsp4e 2 0 2026-03-11 19:05:14.374
+!MESSAGE [LS:GitHub Copilot Language Server][Warning]	[McpAutoApproveService] Invalid McpAutoApproveService config, resetting to empty undefined
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-03-11 19:05:45.946
+!MESSAGE [Info] Document is null for editor: Variable_default_value.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-03-11 19:05:45.949
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/anjan/Desktop/JAVA/PractiseJAVA/src/javaPractise/Variable_default_value.java
